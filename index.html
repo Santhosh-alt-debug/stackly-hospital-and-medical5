@@ -1,0 +1,1425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stackly Hospital & Medical</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=Cinzel:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- SPLASH SCREEN -->
+  <div id="splash" class="splash hidden">
+    <div class="splash-inner"><div class="splash-cross"></div>
+      <div class="splash-logo-ring"></div>
+      <div class="splash-logo-ring ring2"></div>
+      <div class="splash-logo-ring ring3"></div>
+      <div class="splash-icon"><i class="fa-solid fa-plus"></i></div>
+      <div class="splash-brand">STACKLY</div>
+      <div class="splash-tag">Hospital & Medical</div>
+      <div class="splash-text">Initializing Stackly</div>
+      <div class="splash-dots"><span></span><span></span><span></span></div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo" id="navLogo">
+        <div class="logo-mark"><i class="fa-solid fa-plus"></i></div>
+        <div class="logo-text">
+          <span class="logo-stackly">STACKLY</span>
+          <span class="logo-sub">HOSPITAL & MEDICAL</span>
+        </div>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#" class="nav-link active" data-page="home">Home</a></li>
+        <li><a href="#" class="nav-link" data-page="services">Services</a></li>
+        <li><a href="#" class="nav-link" data-page="doctors">Doctors</a></li>
+        <li><a href="#" class="nav-link" data-page="about">About</a></li>
+        <li><a href="#" class="nav-link" data-page="contact">Contact</a></li>
+        <li class="nav-auth-li"><a href="#" class="nav-btn-login nav-auth-btn" data-page="login">Login</a></li>
+        <li class="nav-auth-li"><a href="#" class="nav-btn-signup nav-auth-btn" data-page="signup">Sign Up</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <button class="nav-close-btn" id="navCloseBtn" aria-label="Close menu" style="display:none;"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- PAGE: HOME -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div id="page-home" class="page active">
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-bg-img"></div>
+      <div class="hero-bg">
+        <div class="hero-orb o1"></div>
+        <div class="hero-orb o2"></div>
+        <div class="hero-orb o3"></div>
+      </div>
+      <div class="hero-lines"></div>
+      <div class="hero-content">
+        <div class="hero-left">
+          <div class="hero-eyebrow"><i class="fa-solid fa-shield-heart"></i> Trusted Healthcare Since 2010</div>
+          <h1 class="hero-title">
+            <span class="line line1">Where Science</span>
+            <span class="line line2">Meets Compassion</span>
+            <span class="line line3">Transforms Lives</span>
+          </h1>
+          <p class="hero-desc">Stackly Hospital & Medical delivers world-class healthcare with cutting-edge technology, compassionate care, and an unwavering commitment to your well-being at every step of the journey.</p>
+          <div class="hero-actions">
+            <button class="btn-gold" onclick="event.stopPropagation();navigateTo('contact')"><i class="fa-solid fa-calendar-check"></i> Book Appointment</button>
+            <button class="btn-outline" onclick="showCallToast()"><i class="fa-solid fa-phone-volume"></i> 1800-STACKLY</button>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-num" data-count="15000">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Patients Treated</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num" data-count="120">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Expert Doctors</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num" data-count="40">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Specializations</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num" data-count="14">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Years of Excellence</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="hero-img-main">
+            <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=900&fm=webp&q=85" alt="Stackly Hospital" />
+          </div>
+          <div class="hf-card card-tl">
+            <div class="hfc-icon em"><i class="fa-solid fa-award"></i></div>
+            <div class="hfc-text"><strong>NABH Accredited</strong><span>National Quality Certified</span></div>
+          </div>
+          <div class="hf-card card-br">
+            <div class="hfc-icon go"><i class="fa-solid fa-clock"></i></div>
+            <div class="hfc-text"><strong>24 / 7 Emergency</strong><span>Always ready for you</span></div>
+          </div>
+          <div class="hf-card card-mid">
+            <div class="hfc-icon bl"><i class="fa-solid fa-user-doctor"></i></div>
+            <div class="hfc-text"><strong>120+ Specialists</strong><span>Expert care team</span></div>
+          </div>
+          <div class="hero-dot-grid"></div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- QUICK ACCESS -->
+    <section class="quick-access" id="quick">
+      <div class="container">
+        <div class="qa-grid">
+          <div class="qa-card" onclick="event.stopPropagation();navigateTo('contact')">
+            <div class="qa-icon"><i class="fa-solid fa-calendar-check"></i></div>
+            <h3>Book Appointment</h3>
+            <p>Schedule a visit with our specialists</p>
+            <span class="qa-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+          <div class="qa-card" onclick="show404()">
+            <div class="qa-icon"><i class="fa-solid fa-truck-medical"></i></div>
+            <h3>Emergency Care</h3>
+            <p>Round-the-clock critical care unit</p>
+            <span class="qa-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+          <div class="qa-card" onclick="show404()">
+            <div class="qa-icon"><i class="fa-solid fa-flask"></i></div>
+            <h3>Lab & Diagnostics</h3>
+            <p>Advanced pathology and imaging</p>
+            <span class="qa-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+          <div class="qa-card" onclick="show404()">
+            <div class="qa-icon"><i class="fa-solid fa-phone-volume"></i></div>
+            <h3>Tele-Consultation</h3>
+            <p>Connect with doctors from anywhere</p>
+            <span class="qa-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPECIALTIES HIGHLIGHT -->
+    <section class="specialties" id="specialties">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Our Expertise</span>
+          <h2 class="section-title">Medical <em>Specializations</em></h2>
+          <p class="section-desc">Comprehensive care across every dimension of health, delivered by experts trained at India's finest institutions.</p>
+        </div>
+        <div class="spec-grid">
+          <div class="spec-card" onclick="navigateTo('services')">
+            <div class="spec-icon-wrap"><i class="fa-solid fa-heart-pulse"></i></div>
+            <h3>Cardiology</h3>
+            <p>Advanced heart care with state-of-the-art cath labs and cardiac ICU</p>
+            <span class="spec-link">Learn More <i class="fa-solid fa-chevron-right"></i></span>
+          </div>
+          <div class="spec-card featured" onclick="show404()">
+            <div class="spec-icon-wrap"><i class="fa-solid fa-brain"></i></div>
+            <h3>Neurology</h3>
+            <p>Expert neurological diagnostics and advanced brain surgery unit</p>
+            <span class="spec-link">Learn More <i class="fa-solid fa-chevron-right"></i></span>
+          </div>
+          <div class="spec-card" onclick="navigateTo('services')">
+            <div class="spec-icon-wrap"><i class="fa-solid fa-bone"></i></div>
+            <h3>Orthopedics</h3>
+            <p>Robotic joint replacements and sports injury rehabilitation</p>
+            <span class="spec-link">Learn More <i class="fa-solid fa-chevron-right"></i></span>
+          </div>
+          <div class="spec-card" onclick="navigateTo('services')">
+            <div class="spec-icon-wrap"><i class="fa-solid fa-baby"></i></div>
+            <h3>Pediatrics</h3>
+            <p>Gentle, specialized care for children from birth through adolescence</p>
+            <span class="spec-link">Learn More <i class="fa-solid fa-chevron-right"></i></span>
+          </div>
+          <div class="spec-card" onclick="navigateTo('services')">
+            <div class="spec-icon-wrap"><i class="fa-solid fa-microscope"></i></div>
+            <h3>Oncology</h3>
+            <p>Precision cancer treatment with immunotherapy and targeted therapy</p>
+            <span class="spec-link">Learn More <i class="fa-solid fa-chevron-right"></i></span>
+          </div>
+          <div class="spec-card" onclick="navigateTo('services')">
+            <div class="spec-icon-wrap"><i class="fa-solid fa-eye"></i></div>
+            <h3>Ophthalmology</h3>
+            <p>Laser vision correction and retinal microsurgery expertise</p>
+            <span class="spec-link">Learn More <i class="fa-solid fa-chevron-right"></i></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="why-us" id="why">
+      <div class="why-layout">
+          <div class="why-photo">
+            <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=1000&fm=webp&q=85" alt="Stackly Medical Excellence" />
+            <div class="why-photo-overlay"></div>
+            <div class="why-photo-badge">
+              <i class="fa-solid fa-award"></i>
+              <div><strong>NABH</strong><span>Accredited Hospital</span></div>
+            </div>
+          </div>
+          <div class="why-content">
+            <span class="section-tag">Why Stackly?</span>
+            <h2 class="section-title">Excellence in Every <em>Detail</em></h2>
+            <p class="why-intro">We combine the warmth of a community hospital with the precision of a world-class research center — because your health deserves nothing less.</p>
+            <div class="why-points">
+              <div class="why-point">
+                <div class="wp-icon"><i class="fa-solid fa-robot"></i></div>
+                <div class="wp-text">
+                  <h4>AI-Powered Diagnostics</h4>
+                  <p>Machine learning algorithms assist our radiologists for faster, more accurate readings.</p>
+                </div>
+              </div>
+              <div class="why-point">
+                <div class="wp-icon"><i class="fa-solid fa-user-doctor"></i></div>
+                <div class="wp-text">
+                  <h4>Multidisciplinary Teams</h4>
+                  <p>Specialists collaborate in tumor boards and complex case conferences for optimal outcomes.</p>
+                </div>
+              </div>
+              <div class="why-point">
+                <div class="wp-icon"><i class="fa-solid fa-bed"></i></div>
+                <div class="wp-text">
+                  <h4>Patient-First Philosophy</h4>
+                  <p>Every protocol, every decision, every interaction centers on patient dignity and comfort.</p>
+                </div>
+              </div>
+              <div class="why-point">
+                <div class="wp-icon"><i class="fa-solid fa-globe"></i></div>
+                <div class="wp-text">
+                  <h4>International Standards</h4>
+                  <p>JCI-aligned protocols, sterile environments, and global best practices in patient safety.</p>
+                </div>
+              </div>
+            </div>
+            <button class="btn-primary" onclick="navigateTo('about')">Discover Our Story</button>
+          </div>
+      </div>
+    </section>
+
+    <!-- DOCTORS PREVIEW -->
+    <section class="doctors-preview" id="team">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Our Specialists</span>
+          <h2 class="section-title">Meet Our <em>Doctors</em></h2>
+          <p class="section-desc">A team of passionate, internationally trained physicians dedicated to transforming lives through medicine.</p>
+        </div>
+        <div class="doc-grid">
+          <div class="doc-card" onclick="show404()">
+            <div class="doc-img-wrap">
+              <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&fm=webp&q=80" alt="Dr. Aravind Kumar" />
+              <div class="doc-overlay"><span>View Profile</span></div>
+            </div>
+            <div class="doc-info">
+              <h4>Dr. Aravind Kumar</h4>
+              <span class="doc-spec">Cardiologist</span>
+              <div class="doc-exp"><i class="fa-solid fa-stethoscope"></i> 18 Years Experience</div>
+            </div>
+          </div>
+          <div class="doc-card" onclick="show404()">
+            <div class="doc-img-wrap">
+              <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=400&fm=webp&q=80" alt="Dr. Priya Nair" />
+              <div class="doc-overlay"><span>View Profile</span></div>
+            </div>
+            <div class="doc-info">
+              <h4>Dr. Priya Nair</h4>
+              <span class="doc-spec">Neurologist</span>
+              <div class="doc-exp"><i class="fa-solid fa-stethoscope"></i> 14 Years Experience</div>
+            </div>
+          </div>
+          <div class="doc-card" onclick="show404()">
+            <div class="doc-img-wrap">
+              <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&fm=webp&q=80" alt="Dr. Ramesh Babu" />
+              <div class="doc-overlay"><span>View Profile</span></div>
+            </div>
+            <div class="doc-info">
+              <h4>Dr. Ramesh Babu</h4>
+              <span class="doc-spec">Orthopedic Surgeon</span>
+              <div class="doc-exp"><i class="fa-solid fa-stethoscope"></i> 22 Years Experience</div>
+            </div>
+          </div>
+          <div class="doc-card" onclick="show404()">
+            <div class="doc-img-wrap">
+              <img src="https://images.unsplash.com/photo-1651008376811-b90baee60c1f?w=400&fm=webp&q=80" alt="Dr. Meena Sundaram" />
+              <div class="doc-overlay"><span>View Profile</span></div>
+            </div>
+            <div class="doc-info">
+              <h4>Dr. Meena Sundaram</h4>
+              <span class="doc-spec">Oncologist</span>
+              <div class="doc-exp"><i class="fa-solid fa-stethoscope"></i> 16 Years Experience</div>
+            </div>
+          </div>
+        </div>
+        <div class="section-cta">
+          <button class="btn-outline-dark" onclick="navigateTo('doctors')">View All Doctors</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNOLOGY -->
+    <section class="technology" id="tech">
+      <div class="tech-bg">
+        <div class="tech-orb t1"></div>
+        <div class="tech-orb t2"></div>
+      </div>
+      <div class="container">
+        <div class="section-header light">
+          <span class="section-tag light">Innovation</span>
+          <h2 class="section-title light">Powered by <em>Technology</em></h2>
+          <p class="section-desc light">State-of-the-art equipment and digital infrastructure enabling better care at every touchpoint.</p>
+        </div>
+        <div class="tech-grid">
+          <div class="tech-item" onclick="show404()">
+            <div class="tech-num">01</div>
+            <div class="tech-icon"><i class="fa-solid fa-x-ray"></i></div>
+            <h3>3T MRI Imaging</h3>
+            <p>High-resolution magnetic resonance imaging for precise soft-tissue diagnosis</p>
+          </div>
+          <div class="tech-item" onclick="show404()">
+            <div class="tech-num">02</div>
+            <div class="tech-icon"><i class="fa-solid fa-dna"></i></div>
+            <h3>Genomic Testing</h3>
+            <p>Next-generation sequencing for personalized cancer treatment plans</p>
+          </div>
+          <div class="tech-item" onclick="show404()">
+            <div class="tech-num">03</div>
+            <div class="tech-icon"><i class="fa-solid fa-microchip"></i></div>
+            <h3>Robotic Surgery</h3>
+            <p>Da Vinci surgical system for minimally invasive precision procedures</p>
+          </div>
+          <div class="tech-item" onclick="show404()">
+            <div class="tech-num">04</div>
+            <div class="tech-icon"><i class="fa-solid fa-laptop-medical"></i></div>
+            <h3>Digital Health Records</h3>
+            <p>Unified patient data platform ensuring continuity across all care touchpoints</p>
+          </div>
+          <div class="tech-item" onclick="show404()">
+            <div class="tech-num">05</div>
+            <div class="tech-icon"><i class="fa-solid fa-radiation"></i></div>
+            <h3>Proton Therapy</h3>
+            <p>Advanced radiation oncology with minimal collateral tissue damage</p>
+          </div>
+          <div class="tech-item" onclick="show404()">
+            <div class="tech-num">06</div>
+            <div class="tech-icon"><i class="fa-solid fa-stethoscope"></i></div>
+            <h3>Tele-ICU Monitoring</h3>
+            <p>24/7 remote intensivist oversight for every critical care patient</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Patient Stories</span>
+          <h2 class="section-title">Lives We Have <em>Transformed</em></h2>
+        </div>
+        <div class="testi-grid">
+          <div class="testi-card">
+            <div class="testi-quote"><i class="fa-solid fa-quote-left"></i></div>
+            <p class="testi-text">The cardiac team at Stackly saved my father's life after a massive heart attack. The speed, precision, and compassion of every doctor and nurse was extraordinary.</p>
+            <div class="testi-author">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&fm=webp&q=80" alt="Suresh Krishnamurthy" />
+              <div>
+                <strong>Suresh Krishnamurthy</strong>
+                <span>Salem, Tamil Nadu</span>
+              </div>
+            </div>
+            <div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          </div>
+          <div class="testi-card featured-testi">
+            <div class="testi-quote"><i class="fa-solid fa-quote-left"></i></div>
+            <p class="testi-text">After three failed surgeries elsewhere, Dr. Ramesh performed my knee replacement with robotic precision. I walked without pain for the first time in six years. Truly life-changing.</p>
+            <div class="testi-author">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&fm=webp&q=80" alt="Lakshmi Venkataraman" />
+              <div>
+                <strong>Lakshmi Venkataraman</strong>
+                <span>Coimbatore, Tamil Nadu</span>
+              </div>
+            </div>
+            <div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-quote"><i class="fa-solid fa-quote-left"></i></div>
+            <p class="testi-text">The oncology team's personalized approach to my treatment made every difference. Their genomic testing identified a targeted therapy that achieved complete remission.</p>
+            <div class="testi-author">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&fm=webp&q=80" alt="Karthik Subramanian" />
+              <div>
+                <strong>Karthik Subramanian</strong>
+                <span>Chennai, Tamil Nadu</span>
+              </div>
+            </div>
+            <div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="cta-banner">
+      <div class="cta-orbs">
+        <div class="cta-orb c1"></div>
+        <div class="cta-orb c2"></div>
+      </div>
+      <div class="container">
+        <div class="cta-content">
+          <h2>Your Health Is Our <em>Priority</em></h2>
+          <p>Don't wait. Schedule your comprehensive health check-up today and take control of your well-being.</p>
+          <div class="cta-actions">
+            <button class="btn-white" onclick="event.stopPropagation();navigateTo('contact')">Book a Health Check-Up</button>
+            <button class="btn-outline-white" onclick="showCallToast()">Call: 1800-STACKLY</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- /page-home -->
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- PAGE: SERVICES -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div id="page-services" class="page">
+    <div class="inner-hero">
+      <div class="ih-bg"></div>
+      <div class="ih-img" style="background-image:url('https://images.unsplash.com/photo-1551190822-a9333d879b1f?w=1400&fm=webp&q=40')"></div>
+      <div class="ih-content">
+        <div class="ih-icon-block">
+          <div class="ih-page-icon"><i class="fa-solid fa-stethoscope"></i></div>
+        </div>
+        <div class="ih-title-block">
+          <div class="ih-breadcrumb">
+            <span>Home</span><i class="fa-solid fa-chevron-right"></i><span>Services</span>
+          </div>
+          <h1>Our <em>Services</em></h1>
+        </div>
+        <div class="ih-desc-block">
+          <p>Comprehensive medical services delivered with precision, compassion, and innovation at every step of your care journey.</p>
+        </div>
+      </div>
+    </div>
+    <div class="ih-stat-ribbon">
+      <div class="container">
+        <div class="ih-stat-inner">
+        <div class="ih-stat-item"><i class="fa-solid fa-truck-medical"></i><div><strong>24/7</strong><span>Emergency Care</span></div></div>
+        <div class="ih-stat-item"><i class="fa-solid fa-scissors"></i><div><strong>12</strong><span>Operating Theaters</span></div></div>
+        <div class="ih-stat-item"><i class="fa-solid fa-flask"></i><div><strong>NABL</strong><span>Accredited Lab</span></div></div>
+        <div class="ih-stat-item"><i class="fa-solid fa-heart-pulse"></i><div><strong>40+</strong><span>Specializations</span></div></div>
+        </div>
+      </div>
+    </div>
+    <section class="inner-section">
+      <div class="container">
+        <div class="services-mega-grid">
+          <div class="smg-card" onclick="show404()">
+            <div class="smg-img"><img src="https://images.unsplash.com/photo-1551190822-a9333d879b1f?w=600&fm=webp&q=80" alt="Emergency Medicine" /></div>
+            <div class="smg-body">
+              <div class="smg-icon"><i class="fa-solid fa-truck-medical"></i></div>
+              <h3>Emergency Medicine</h3>
+              <p>Our 24/7 emergency department is equipped with advanced trauma bays, rapid diagnostic units, and critical care specialists on call at all times. We handle everything from minor injuries to life-threatening emergencies with speed and precision. Every minute counts and our teams are trained to respond in under five minutes.</p>
+              <ul class="smg-list">
+                <li><i class="fa-solid fa-check"></i> Level 1 Trauma Center</li>
+                <li><i class="fa-solid fa-check"></i> Advanced Life Support</li>
+                <li><i class="fa-solid fa-check"></i> Rapid Triage System</li>
+                <li><i class="fa-solid fa-check"></i> Helicopter Landing Pad</li>
+              </ul>
+              <button class="btn-primary sm" onclick="event.stopPropagation();show404()">Know More</button>
+            </div>
+          </div>
+          <div class="smg-card" onclick="show404()">
+            <div class="smg-img"><img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?w=600&fm=webp&q=80" alt="Surgical Services" /></div>
+            <div class="smg-body">
+              <div class="smg-icon"><i class="fa-solid fa-scissors"></i></div>
+              <h3>Surgical Services</h3>
+              <p>Stackly's surgical wing features 12 state-of-the-art operating theaters, including dedicated cardiac, neuro, and robotic surgery suites. Our surgeons perform over 8,000 procedures annually, ranging from routine laparoscopies to complex multi-organ transplants, all under stringent international safety protocols.</p>
+              <ul class="smg-list">
+                <li><i class="fa-solid fa-check"></i> 12 Operating Theaters</li>
+                <li><i class="fa-solid fa-check"></i> Robotic Da Vinci System</li>
+                <li><i class="fa-solid fa-check"></i> Laminar Flow OR Suites</li>
+                <li><i class="fa-solid fa-check"></i> Post-Op Intensive Care</li>
+              </ul>
+              <button class="btn-primary sm" onclick="event.stopPropagation();show404()">Know More</button>
+            </div>
+          </div>
+          <div class="smg-card" onclick="show404()">
+            <div class="smg-img"><img src="https://images.unsplash.com/photo-1584432810601-6c7f27d2362b?w=600&fm=webp&q=80" alt="Diagnostics & Imaging" /></div>
+            <div class="smg-body">
+              <div class="smg-icon"><i class="fa-solid fa-x-ray"></i></div>
+              <h3>Diagnostics & Imaging</h3>
+              <p>Our diagnostic center offers a complete spectrum of laboratory and imaging services under one roof. From routine blood work to advanced molecular diagnostics and interventional radiology, our NABL-accredited laboratory processes over 2,000 samples daily with results available within hours.</p>
+              <ul class="smg-list">
+                <li><i class="fa-solid fa-check"></i> 3T MRI & 128-Slice CT</li>
+                <li><i class="fa-solid fa-check"></i> PET-CT Scanning</li>
+                <li><i class="fa-solid fa-check"></i> NABL Accredited Lab</li>
+                <li><i class="fa-solid fa-check"></i> Digital Pathology</li>
+              </ul>
+              <button class="btn-primary sm" onclick="event.stopPropagation();show404()">Know More</button>
+            </div>
+          </div>
+          <div class="smg-card" onclick="show404()">
+            <div class="smg-img"><img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&fm=webp&q=80" alt="Rehabilitation" /></div>
+            <div class="smg-body">
+              <div class="smg-icon"><i class="fa-solid fa-person-walking"></i></div>
+              <h3>Rehabilitation & Physiotherapy</h3>
+              <p>Recovery is as important as treatment. Our rehabilitation center houses dedicated units for neuro-rehabilitation, cardiac recovery, sports injuries, and post-surgical recovery. Certified physiotherapists design personalized programs integrating hydrotherapy, occupational therapy, and advanced exercise science.</p>
+              <ul class="smg-list">
+                <li><i class="fa-solid fa-check"></i> Hydrotherapy Pool</li>
+                <li><i class="fa-solid fa-check"></i> Neuro-Rehab Unit</li>
+                <li><i class="fa-solid fa-check"></i> Sports Medicine</li>
+                <li><i class="fa-solid fa-check"></i> Speech & Language Therapy</li>
+              </ul>
+              <button class="btn-primary sm" onclick="event.stopPropagation();show404()">Know More</button>
+            </div>
+          </div>
+          <div class="smg-card" onclick="show404()">
+            <div class="smg-img"><img src="https://images.unsplash.com/photo-1631815589968-fdb09a223b1e?w=600&fm=webp&q=80" alt="Maternal & Child Care" /></div>
+            <div class="smg-body">
+              <div class="smg-icon"><i class="fa-solid fa-baby"></i></div>
+              <h3>Maternal & Child Care</h3>
+              <p>Our women and children's institute provides end-to-end care from preconception counseling through pediatric adolescent medicine. The labor and delivery unit features private LDR suites, a Level III NICU with 40 beds, and a dedicated pediatric surgical team available around the clock.</p>
+              <ul class="smg-list">
+                <li><i class="fa-solid fa-check"></i> Level III NICU</li>
+                <li><i class="fa-solid fa-check"></i> Private LDR Suites</li>
+                <li><i class="fa-solid fa-check"></i> Fetal Medicine Unit</li>
+                <li><i class="fa-solid fa-check"></i> Pediatric Surgery</li>
+              </ul>
+              <button class="btn-primary sm" onclick="event.stopPropagation();show404()">Know More</button>
+            </div>
+          </div>
+          <div class="smg-card" onclick="show404()">
+            <div class="smg-img"><img src="https://images.unsplash.com/photo-1509822929063-6b6cfc9b42f2?w=600&fm=webp&q=80" alt="Mental Health" /></div>
+            <div class="smg-body">
+              <div class="smg-icon"><i class="fa-solid fa-brain"></i></div>
+              <h3>Mental Health & Wellness</h3>
+              <p>Mental health is integral to total well-being. Stackly's psychiatric and psychology department offers inpatient, outpatient, and day-care services for a full range of mental health conditions. Our integrated model combines pharmacotherapy, cognitive behavioral therapy, and holistic wellness programs.</p>
+              <ul class="smg-list">
+                <li><i class="fa-solid fa-check"></i> Inpatient Psychiatry Unit</li>
+                <li><i class="fa-solid fa-check"></i> CBT & DBT Programs</li>
+                <li><i class="fa-solid fa-check"></i> Addiction Recovery</li>
+                <li><i class="fa-solid fa-check"></i> Child & Adolescent Psychiatry</li>
+              </ul>
+              <button class="btn-primary sm" onclick="event.stopPropagation();show404()">Know More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- PAGE: DOCTORS -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div id="page-doctors" class="page">
+    <div class="inner-hero">
+      <div class="ih-bg"></div>
+      <div class="ih-img" style="background-image:url('https://images.unsplash.com/photo-1579154204601-01588f351e67?w=1400&fm=webp&q=40')"></div>
+      <div class="ih-content">
+        <div class="ih-icon-block">
+          <div class="ih-page-icon"><i class="fa-solid fa-user-doctor"></i></div>
+        </div>
+        <div class="ih-title-block">
+          <div class="ih-breadcrumb">
+            <span>Home</span><i class="fa-solid fa-chevron-right"></i><span>Doctors</span>
+          </div>
+          <h1>Our <em>Doctors</em></h1>
+        </div>
+        <div class="ih-desc-block">
+          <p>Internationally trained specialists committed to delivering the finest standard of care to every patient.</p>
+        </div>
+      </div>
+    </div>
+    <div class="ih-stat-ribbon">
+      <div class="container">
+        <div class="ih-stat-inner">
+        <div class="ih-stat-item"><i class="fa-solid fa-user-doctor"></i><div><strong>120+</strong><span>Expert Doctors</span></div></div>
+        <div class="ih-stat-item"><i class="fa-solid fa-stethoscope"></i><div><strong>40+</strong><span>Specializations</span></div></div>
+        <div class="ih-stat-item"><i class="fa-solid fa-award"></i><div><strong>NABH</strong><span>Accredited</span></div></div>
+        <div class="ih-stat-item"><i class="fa-solid fa-star"></i><div><strong>4.9 / 5</strong><span>Patient Rating</span></div></div>
+        </div>
+      </div>
+    </div>
+    <section class="inner-section">
+      <div class="container">
+        <div class="doctors-full-grid">
+          <div class="df-card" onclick="show404()">
+            <div class="df-img"><img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=500&fm=webp&q=80" alt="Dr. Aravind Kumar" /></div>
+            <div class="df-info">
+              <h3>Dr. Aravind Kumar</h3>
+              <span class="df-spec">Senior Cardiologist & Interventional Cardiology</span>
+              <p class="df-desc">MBBS, MD, DM (Cardiology) — AIIMS Delhi. Fellowship from Johns Hopkins, USA. Pioneer of structural heart disease interventions in South India with over 3,000 successful procedures.</p>
+              <div class="df-tags"><span>Heart Failure</span><span>Angioplasty</span><span>Valve Repair</span></div>
+              <div class="df-meta"><i class="fa-solid fa-stethoscope"></i> 18 Years &nbsp;|&nbsp; <i class="fa-solid fa-star"></i> 4.9/5.0</div>
+              <button class="btn-primary sm" onclick="event.stopPropagation();navigateTo('contact')">Book Appointment</button>
+            </div>
+          </div>
+          <div class="df-card" onclick="show404()">
+            <div class="df-img"><img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=500&fm=webp&q=80" alt="Dr. Priya Nair" /></div>
+            <div class="df-info">
+              <h3>Dr. Priya Nair</h3>
+              <span class="df-spec">Consultant Neurologist & Stroke Specialist</span>
+              <p class="df-desc">MBBS, MD (Medicine), DM (Neurology) — CMC Vellore. Fellowship in Vascular Neurology, Cleveland Clinic. Leads the Comprehensive Stroke Program at Stackly.</p>
+              <div class="df-tags"><span>Stroke</span><span>Epilepsy</span><span>Movement Disorders</span></div>
+              <div class="df-meta"><i class="fa-solid fa-stethoscope"></i> 14 Years &nbsp;|&nbsp; <i class="fa-solid fa-star"></i> 4.8/5.0</div>
+              <button class="btn-primary sm" onclick="event.stopPropagation();navigateTo('contact')">Book Appointment</button>
+            </div>
+          </div>
+          <div class="df-card" onclick="show404()">
+            <div class="df-img"><img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=500&fm=webp&q=80" alt="Dr. Ramesh Babu" /></div>
+            <div class="df-info">
+              <h3>Dr. Ramesh Babu</h3>
+              <span class="df-spec">Chief Orthopedic Surgeon & Joint Replacement</span>
+              <p class="df-desc">MBBS, MS (Ortho), Fellowship in Arthroplasty — University of Bern, Switzerland. Over 5,000 joint replacements performed. Expert in robotic-assisted knee and hip surgery.</p>
+              <div class="df-tags"><span>Knee Replacement</span><span>Hip Surgery</span><span>Spine</span></div>
+              <div class="df-meta"><i class="fa-solid fa-stethoscope"></i> 22 Years &nbsp;|&nbsp; <i class="fa-solid fa-star"></i> 4.9/5.0</div>
+              <button class="btn-primary sm" onclick="event.stopPropagation();navigateTo('contact')">Book Appointment</button>
+            </div>
+          </div>
+          <div class="df-card" onclick="show404()">
+            <div class="df-img"><img src="https://images.unsplash.com/photo-1651008376811-b90baee60c1f?w=500&fm=webp&q=80" alt="Dr. Meena Sundaram" /></div>
+            <div class="df-info">
+              <h3>Dr. Meena Sundaram</h3>
+              <span class="df-spec">Senior Oncologist & Hematology Specialist</span>
+              <p class="df-desc">MBBS, MD, DM (Medical Oncology) — Tata Memorial, Mumbai. Research fellow, MD Anderson Cancer Center, Texas. Specializes in precision oncology and immunotherapy protocols.</p>
+              <div class="df-tags"><span>Breast Cancer</span><span>Leukemia</span><span>Immunotherapy</span></div>
+              <div class="df-meta"><i class="fa-solid fa-stethoscope"></i> 16 Years &nbsp;|&nbsp; <i class="fa-solid fa-star"></i> 4.8/5.0</div>
+              <button class="btn-primary sm" onclick="event.stopPropagation();navigateTo('contact')">Book Appointment</button>
+            </div>
+          </div>
+          <div class="df-card" onclick="show404()">
+            <div class="df-img"><img src="https://images.unsplash.com/photo-1527613426441-4da17471b66d?w=500&fm=webp&q=80" alt="Dr. Vijay Anand" /></div>
+            <div class="df-info">
+              <h3>Dr. Vijay Anand</h3>
+              <span class="df-spec">Neurosurgeon & Skull Base Surgery</span>
+              <p class="df-desc">MBBS, MS (Surgery), MCh (Neurosurgery) — NIMHANS Bangalore. Fellowship, University Hospital Zurich. Expert in minimally invasive brain tumor resection and spinal cord surgeries.</p>
+              <div class="df-tags"><span>Brain Tumors</span><span>Spinal Surgery</span><span>Vascular</span></div>
+              <div class="df-meta"><i class="fa-solid fa-stethoscope"></i> 19 Years &nbsp;|&nbsp; <i class="fa-solid fa-star"></i> 4.9/5.0</div>
+              <button class="btn-primary sm" onclick="event.stopPropagation();navigateTo('contact')">Book Appointment</button>
+            </div>
+          </div>
+          <div class="df-card" onclick="show404()">
+            <div class="df-img"><img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=500&fm=webp&q=80" alt="Dr. Kavitha Rajan" /></div>
+            <div class="df-info">
+              <h3>Dr. Kavitha Rajan</h3>
+              <span class="df-spec">Pediatrician & Neonatologist</span>
+              <p class="df-desc">MBBS, MD (Pediatrics), Fellowship in Neonatology — AIIMS Chennai. Passionate advocate for child health, she has established the award-winning NICU program at Stackly, reducing neonatal mortality by 40%.</p>
+              <div class="df-tags"><span>Neonatology</span><span>Pediatric ICU</span><span>Vaccines</span></div>
+              <div class="df-meta"><i class="fa-solid fa-stethoscope"></i> 12 Years &nbsp;|&nbsp; <i class="fa-solid fa-star"></i> 4.9/5.0</div>
+              <button class="btn-primary sm" onclick="event.stopPropagation();navigateTo('contact')">Book Appointment</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- PAGE: ABOUT -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div id="page-about" class="page">
+    <div class="inner-hero">
+      <div class="ih-bg"></div>
+      <div class="ih-img" style="background-image:url('https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=1400&fm=webp&q=40')"></div>
+      <div class="ih-content">
+        <div class="ih-icon-block">
+          <div class="ih-page-icon"><i class="fa-solid fa-landmark"></i></div>
+        </div>
+        <div class="ih-title-block">
+          <div class="ih-breadcrumb">
+            <span>Home</span><i class="fa-solid fa-chevron-right"></i><span>About</span>
+          </div>
+          <h1>About <em>Stackly</em></h1>
+        </div>
+        <div class="ih-desc-block">
+          <p>A legacy of healing, innovation, and hope — built for the communities of Tamil Nadu and beyond since 2010.</p>
+        </div>
+      </div>
+    </div>
+    <div class="ih-stat-ribbon">
+      <div class="container">
+        <div class="ih-stat-inner">
+        <div class="ih-stat-item"><i class="fa-solid fa-calendar"></i><div><strong>2010</strong><span>Founded</span></div></div>
+        <div class="ih-stat-item"><i class="fa-solid fa-bed"></i><div><strong>300</strong><span>Bed Capacity</span></div></div>
+        <div class="ih-stat-item"><i class="fa-solid fa-users"></i><div><strong>500+</strong><span>Staff Members</span></div></div>
+        <div class="ih-stat-item"><i class="fa-solid fa-globe"></i><div><strong>JCI</strong><span>Standards Aligned</span></div></div>
+        </div>
+      </div>
+    </div>
+    <section class="inner-section">
+      <div class="container">
+        <div class="about-layout">
+          <div class="about-visual-col">
+            <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=900&fm=webp&q=85" alt="Stackly Hospital Building" class="about-main-img" />
+            <div class="about-stat-cards">
+              <div class="asc"><span class="asc-num">2010</span><span class="asc-label">Founded</span></div>
+              <div class="asc"><span class="asc-num">500+</span><span class="asc-label">Staff Members</span></div>
+              <div class="asc"><span class="asc-num">300</span><span class="asc-label">Bed Capacity</span></div>
+              <div class="asc"><span class="asc-num">NABH</span><span class="asc-label">Accredited</span></div>
+            </div>
+          </div>
+          <div class="about-text">
+            <span class="section-tag">Who We Are</span>
+            <h2>Healing With Heart, <em>Leading With Science</em></h2>
+            <p>Founded in 2010 in Salem, Tamil Nadu, Stackly Hospital & Medical began as a 50-bed community hospital with a simple yet powerful vision: to deliver world-class healthcare to every patient, regardless of their background or circumstance.</p>
+            <p>Over fourteen years, we have grown into a 300-bed multi-specialty hospital with over 500 dedicated staff, 120 specialist doctors, and partnerships with leading global medical institutions. Our state-of-the-art facilities in Salem stand as a beacon of excellence for South India's healthcare landscape.</p>
+            <p>We are accredited by the National Accreditation Board for Hospitals & Healthcare Providers (NABH) and align all our protocols with Joint Commission International (JCI) standards. Our research division actively publishes in peer-reviewed journals, contributing to the global body of medical knowledge.</p>
+            <div class="about-values">
+              <div class="av-item"><i class="fa-solid fa-heart"></i><span>Compassion</span></div>
+              <div class="av-item"><i class="fa-solid fa-microscope"></i><span>Innovation</span></div>
+              <div class="av-item"><i class="fa-solid fa-shield-halved"></i><span>Integrity</span></div>
+              <div class="av-item"><i class="fa-solid fa-users"></i><span>Community</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-section">
+          <h2 class="section-title centered">Our <em>Journey</em></h2>
+          <div class="timeline">
+            <div class="tl-item left">
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <span class="tl-year">2010</span>
+                <h4>Foundation</h4>
+                <p>Stackly Hospital opens its doors in Salem with 50 beds and a team of 20 dedicated doctors.</p>
+              </div>
+            </div>
+            <div class="tl-item right">
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <span class="tl-year">2013</span>
+                <h4>NABH Accreditation</h4>
+                <p>Achieved National Accreditation Board certification, validating our commitment to quality standards.</p>
+              </div>
+            </div>
+            <div class="tl-item left">
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <span class="tl-year">2016</span>
+                <h4>Expansion to 200 Beds</h4>
+                <p>Major infrastructure expansion adding cardiac care, neurology, and a dedicated ICU wing.</p>
+              </div>
+            </div>
+            <div class="tl-item right">
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <span class="tl-year">2019</span>
+                <h4>Robotic Surgery Launch</h4>
+                <p>Tamil Nadu's first Da Vinci robotic surgical system installed, revolutionizing minimally invasive care.</p>
+              </div>
+            </div>
+            <div class="tl-item left">
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <span class="tl-year">2022</span>
+                <h4>Research Institute</h4>
+                <p>Stackly Research Institute inaugurated, focusing on oncology, cardiology, and infectious disease.</p>
+              </div>
+            </div>
+            <div class="tl-item right">
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <span class="tl-year">2024</span>
+                <h4>300-Bed Expansion</h4>
+                <p>New tower inaugurated, bringing total capacity to 300 beds with 12 state-of-the-art operating theaters.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- PAGE: CONTACT -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div id="page-contact" class="page">
+    <div class="inner-hero">
+      <div class="ih-bg"></div>
+      <div class="ih-img" style="background-image:url('https://images.unsplash.com/photo-1504439468489-c8920d796a29?w=1400&fm=webp&q=40')"></div>
+      <div class="ih-content">
+        <div class="ih-icon-block">
+          <div class="ih-page-icon"><i class="fa-solid fa-phone-volume"></i></div>
+        </div>
+        <div class="ih-title-block">
+          <div class="ih-breadcrumb">
+            <span>Home</span><i class="fa-solid fa-chevron-right"></i><span>Contact</span>
+          </div>
+          <h1>Contact <em>Us</em></h1>
+        </div>
+        <div class="ih-desc-block">
+          <p>We are here for you around the clock — reach out for appointments, queries, or emergencies.</p>
+        </div>
+      </div>
+    </div>
+    <div class="ih-stat-ribbon">
+      <div class="container">
+        <div class="ih-stat-inner">
+        <div class="ih-stat-item"><i class="fa-solid fa-phone"></i><div><strong>1800-STACKLY</strong><span>Toll Free</span></div></div>
+        <div class="ih-stat-item"><i class="fa-solid fa-clock"></i><div><strong>24 / 7</strong><span>Emergency</span></div></div>
+        <div class="ih-stat-item"><i class="fa-solid fa-location-dot"></i><div><strong>Salem</strong><span>Tamil Nadu</span></div></div>
+        <div class="ih-stat-item"><i class="fa-solid fa-envelope"></i><div><strong>Email Us</strong><span>Quick Response</span></div></div>
+        </div>
+      </div>
+    </div>
+    <section class="inner-section">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info">
+            <h2>Let Us <em>Help You</em></h2>
+            <p>Whether you need to schedule an appointment, get medical advice, or reach our emergency services, our team is available 24 hours a day, 7 days a week.</p>
+            <div class="ci-items">
+              <div class="ci-item">
+                <div class="ci-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div>
+                  <h4>Hospital Address</h4>
+                  <p>Chinna Thirupathi, Salem,<br/>Tamil Nadu, India — 636 001</p>
+                </div>
+              </div>
+              <div class="ci-item">
+                <div class="ci-icon"><i class="fa-solid fa-phone"></i></div>
+                <div>
+                  <h4>Phone Numbers</h4>
+                  <p>General: 1800-STACKLY<br/>Emergency: +91 427 000 0000</p>
+                </div>
+              </div>
+              <div class="ci-item">
+                <div class="ci-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div>
+                  <h4>Email</h4>
+                  <p>info@stacklyhospital.com<br/>appointments@stacklyhospital.com</p>
+                </div>
+              </div>
+              <div class="ci-item">
+                <div class="ci-icon"><i class="fa-solid fa-clock"></i></div>
+                <div>
+                  <h4>Working Hours</h4>
+                  <p>OPD: Mon–Sat, 8:00 AM – 8:00 PM<br/>Emergency: 24 Hours / 7 Days</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="contact-form-wrap">
+            <div class="contact-form">
+              <h3>Send Us a Message</h3>
+              <div class="cf-field">
+                <label for="cf-name">Full Name</label>
+                <input id="cf-name" type="text" placeholder="Your full name" pattern="[A-Za-z ]{2,50}" inputmode="text" title="Name must contain only letters and spaces (2–50 characters)" autocomplete="name" />
+                <span class="cf-error" id="cf-name-err"></span>
+              </div>
+              <div class="cf-field">
+                <label for="cf-email">Email Address</label>
+                <input id="cf-email" type="email" placeholder="your@email.com" autocomplete="email" />
+                <span class="cf-error" id="cf-email-err"></span>
+              </div>
+              <div class="cf-field">
+                <label for="cf-phone">Phone Number</label>
+                <input id="cf-phone" type="tel" placeholder="+91 00000 00000" pattern="[6-9][0-9]{9}" maxlength="10" title="Enter a valid 10-digit Indian mobile number" autocomplete="tel" />
+                <span class="cf-error" id="cf-phone-err"></span>
+              </div>
+              <div class="cf-field">
+                <label for="cf-dept">Department</label>
+                <select id="cf-dept">
+                  <option value="">Select a department</option>
+                  <option>Cardiology</option>
+                  <option>Neurology</option>
+                  <option>Orthopedics</option>
+                  <option>Oncology</option>
+                  <option>Pediatrics</option>
+                  <option>Emergency</option>
+                </select>
+                <span class="cf-error" id="cf-dept-err"></span>
+              </div>
+              <div class="cf-field">
+                <label for="cf-msg">Message</label>
+                <textarea id="cf-msg" placeholder="How can we help you?" minlength="10"></textarea>
+                <span class="cf-error" id="cf-msg-err"></span>
+              </div>
+              <button class="btn-primary full" onclick="submitContactForm()">Send Message</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- PAGE: LOGIN -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div id="page-login" class="page">
+    <div class="auth-page">
+      <div class="auth-visual">
+        <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?w=1200&fm=webp&q=85" alt="Stackly Hospital" />
+        <div class="auth-overlay">
+          <div class="auth-overlay-top">
+            <div class="auth-logo-big" id="loginLogoClick">
+              <div class="logo-mark"><i class="fa-solid fa-plus"></i></div>
+              <span>STACKLY</span>
+            </div>
+            <div class="auth-trust-row">
+              <span class="auth-trust-badge"><i class="fa-solid fa-shield-halved"></i> NABH Accredited</span>
+              <span class="auth-trust-badge"><i class="fa-solid fa-star"></i> ISO 9001 Certified</span>
+            </div>
+          </div>
+          <div class="auth-overlay-mid">
+            <div class="auth-stat-card">
+              <div class="asc-icon em"><i class="fa-solid fa-heart-pulse"></i></div>
+              <div><span class="asc-val">15,000+</span><span class="asc-lbl">Patients Treated</span></div>
+            </div>
+            <div class="auth-stat-card">
+              <div class="asc-icon go"><i class="fa-solid fa-user-doctor"></i></div>
+              <div><span class="asc-val">120+</span><span class="asc-lbl">Expert Specialists</span></div>
+            </div>
+            <div class="auth-stat-card">
+              <div class="asc-icon bl"><i class="fa-solid fa-clock"></i></div>
+              <div><span class="asc-val">24 / 7</span><span class="asc-lbl">Emergency Care</span></div>
+            </div>
+          </div>
+          <div class="auth-overlay-bot">
+            <h2>Welcome <em>Back</em></h2>
+            <p>Your trusted health partner. Continue your care journey with Stackly's world-class medical services.</p>
+          </div>
+        </div>
+      </div>
+      <div class="auth-form-side">
+        <div class="auth-form-wrap">
+          <h2>Sign In</h2>
+          <p class="auth-sub">Choose your role to continue</p>
+          <div class="role-selector" id="loginRoleSelector">
+            <button class="role-btn active" data-role="user" onclick="selectRole(this,'login')">
+              <i class="fa-solid fa-user"></i> Patient / User
+            </button>
+            <button class="role-btn" data-role="admin" onclick="selectRole(this,'login')">
+              <i class="fa-solid fa-user-shield"></i> Admin
+            </button>
+          </div>
+          <div class="af-field">
+            <label for="login-email">Email Address</label>
+            <div class="af-input-wrap"><i class="fa-solid fa-envelope"></i><input id="login-email" type="email" placeholder="your@email.com" autocomplete="email" /></div>
+            <span class="cf-error" id="login-email-err"></span>
+          </div>
+          <div class="af-field">
+            <label for="loginPass">Password</label>
+            <div class="af-input-wrap"><i class="fa-solid fa-lock"></i><input id="loginPass" type="password" placeholder="Enter your password (min 6 characters)" autocomplete="current-password" /></div>
+            <button class="toggle-pass" type="button" onclick="togglePass('loginPass')"><i class="fa-solid fa-eye"></i></button>
+            <span class="cf-error" id="login-pass-err"></span>
+          </div>
+          <div class="af-options">
+            <label class="checkbox-label"><input type="checkbox" id="rememberMe" onchange="handleRememberMe(this)" /> Remember me</label>
+            <a href="#" onclick="show404(); return false;" class="forgot-link">Forgot password?</a>
+          </div>
+          <button class="btn-primary full mt" onclick="handleLogin()">Sign In</button>
+          <p class="auth-switch">Don't have an account? <a href="#" onclick="navigateTo('signup'); return false;">Create one here</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- PAGE: SIGNUP -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div id="page-signup" class="page">
+    <div class="auth-page">
+      <div class="auth-visual">
+        <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1200&fm=webp&q=85" alt="Stackly Medical Team" />
+        <div class="auth-overlay">
+          <div class="auth-overlay-top">
+            <div class="auth-logo-big" id="signupLogoClick">
+              <div class="logo-mark"><i class="fa-solid fa-plus"></i></div>
+              <span>STACKLY</span>
+            </div>
+            <div class="auth-trust-row">
+              <span class="auth-trust-badge"><i class="fa-solid fa-lock"></i> 100% Secure</span>
+              <span class="auth-trust-badge"><i class="fa-solid fa-user-shield"></i> Privacy Protected</span>
+            </div>
+          </div>
+          <div class="auth-overlay-mid">
+            <div class="auth-stat-card">
+              <div class="asc-icon em"><i class="fa-solid fa-microscope"></i></div>
+              <div><span class="asc-val">40+</span><span class="asc-lbl">Medical Specialties</span></div>
+            </div>
+            <div class="auth-stat-card">
+              <div class="asc-icon go"><i class="fa-solid fa-landmark"></i></div>
+              <div><span class="asc-val">300</span><span class="asc-lbl">Bed Capacity</span></div>
+            </div>
+            <div class="auth-stat-card">
+              <div class="asc-icon bl"><i class="fa-solid fa-calendar-check"></i></div>
+              <div><span class="asc-val">14 Yrs</span><span class="asc-lbl">Serving Salem</span></div>
+            </div>
+            <div class="auth-stat-card">
+              <div class="asc-icon em"><i class="fa-solid fa-user-doctor"></i></div>
+              <div><span class="asc-val">120+</span><span class="asc-lbl">Expert Doctors</span></div>
+            </div>
+            <div class="auth-stat-card">
+              <div class="asc-icon go"><i class="fa-solid fa-heart-pulse"></i></div>
+              <div><span class="asc-val">15,000+</span><span class="asc-lbl">Patients Treated</span></div>
+            </div>
+          </div>
+          <div class="auth-overlay-bot">
+            <h2>Join <em>Stackly</em></h2>
+            <p>Begin your journey toward better health with South India's most trusted hospital network.</p>
+          </div>
+        </div>
+      </div>
+      <div class="auth-form-side">
+        <div class="auth-form-wrap">
+          <h2>Create Account</h2>
+          <p class="auth-sub">Register as a patient or admin</p>
+          <div class="role-selector">
+            <button class="role-btn active" data-role="user" onclick="selectRole(this,'signup')">
+              <i class="fa-solid fa-user"></i> Patient / User
+            </button>
+            <button class="role-btn" data-role="admin" onclick="selectRole(this,'signup')">
+              <i class="fa-solid fa-user-shield"></i> Admin
+            </button>
+          </div>
+          <div class="af-row">
+            <div class="af-field">
+              <label for="su-fname">First Name</label>
+              <div class="af-input-wrap"><i class="fa-solid fa-user"></i><input id="su-fname" type="text" placeholder="First name" pattern="[A-Za-z]{2,30}" autocomplete="given-name" /></div>
+              <span class="cf-error" id="su-fname-err"></span>
+            </div>
+            <div class="af-field">
+              <label for="su-lname">Last Name</label>
+              <div class="af-input-wrap"><i class="fa-solid fa-user"></i><input id="su-lname" type="text" placeholder="Last name" pattern="[A-Za-z]{2,30}" autocomplete="family-name" /></div>
+              <span class="cf-error" id="su-lname-err"></span>
+            </div>
+          </div>
+          <div class="af-field">
+            <label for="su-email">Email Address</label>
+            <div class="af-input-wrap"><i class="fa-solid fa-envelope"></i><input id="su-email" type="email" placeholder="your@email.com" autocomplete="email" /></div>
+            <span class="cf-error" id="su-email-err"></span>
+          </div>
+          <div class="af-field">
+            <label for="su-phone">Phone Number</label>
+            <div class="af-input-wrap"><i class="fa-solid fa-phone"></i><input id="su-phone" type="tel" placeholder="10-digit mobile number" pattern="[6-9][0-9]{9}" maxlength="10" autocomplete="tel" /></div>
+            <span class="cf-error" id="su-phone-err"></span>
+          </div>
+          <div class="af-field">
+            <label for="signupPass">Password</label>
+            <div class="af-input-wrap"><i class="fa-solid fa-lock"></i><input id="signupPass" type="password" placeholder="Min 8 chars, 1 number, 1 uppercase" autocomplete="new-password" /></div>
+            <button class="toggle-pass" type="button" onclick="togglePass('signupPass')"><i class="fa-solid fa-eye"></i></button>
+            <span class="cf-error" id="su-pass-err"></span>
+          </div>
+          <div class="af-field">
+            <label for="su-confirm">Confirm Password</label>
+            <div class="af-input-wrap"><i class="fa-solid fa-lock"></i><input id="su-confirm" type="password" placeholder="Repeat your password" autocomplete="new-password" /></div>
+            <span class="cf-error" id="su-confirm-err"></span>
+          </div>
+          <div class="af-check">
+            <label class="checkbox-label"><input type="checkbox" id="su-terms" /> I agree to the <a href="#" onclick="show404(); return false;">Terms &amp; Conditions</a></label>
+            <span class="cf-error" id="su-terms-err"></span>
+          </div>
+          <button class="btn-primary full mt" onclick="handleSignup()">Create Account</button>
+          <p class="auth-switch">Already have an account? <a href="#" onclick="navigateTo('login'); return false;">Sign in here</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- PAGE: DASHBOARD SELECT (after login) -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div id="page-dashboard-patient" class="page">
+    <div class="dashboard-page patient-dash">
+      <aside class="dash-sidebar">
+        <div class="dsb-logo" onclick="triggerSplash()">
+          <div class="logo-mark sm"><i class="fa-solid fa-plus"></i></div>
+          <span>STACKLY</span>
+        </div>
+        <nav class="dsb-nav">
+          <a href="#" class="dsb-link active" onclick="show404(); return false;"><i class="fa-solid fa-house-medical"></i> Dashboard</a>
+          <a href="#" class="dsb-link" onclick="show404(); return false;"><i class="fa-solid fa-calendar-check"></i> Appointments</a>
+          <a href="#" class="dsb-link" onclick="show404(); return false;"><i class="fa-solid fa-file-medical"></i> Medical Records</a>
+          <a href="#" class="dsb-link" onclick="show404(); return false;"><i class="fa-solid fa-pills"></i> Prescriptions</a>
+          <a href="#" class="dsb-link" onclick="show404(); return false;"><i class="fa-solid fa-flask"></i> Lab Reports</a>
+          <a href="#" class="dsb-link" onclick="show404(); return false;"><i class="fa-solid fa-receipt"></i> Billing</a>
+          <a href="#" class="dsb-link" onclick="show404(); return false;"><i class="fa-solid fa-video"></i> Tele-Consult</a>
+          <a href="#" class="dsb-link" onclick="show404(); return false;"><i class="fa-solid fa-gear"></i> Settings</a>
+        </nav>
+        <button class="dsb-logout" onclick="navigateTo('home')"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</button>
+      </aside>
+      <main class="dash-main">
+        <div class="dash-topbar">
+          <div>
+            <h2>Patient Dashboard</h2>
+            <p>Welcome back, <strong>Santhosh</strong> — <span id="pdDate"></span></p>
+          </div>
+          <div class="dash-avatar"><i class="fa-solid fa-circle-user"></i></div>
+        </div>
+        <div class="dash-widgets">
+          <div class="dw-card teal" onclick="show404()">
+            <div class="dw-icon"><i class="fa-solid fa-calendar-check"></i></div>
+            <div><h4>Next Appointment</h4><p>Dr. Aravind Kumar — Jun 5, 2026</p></div>
+          </div>
+          <div class="dw-card gold" onclick="show404()">
+            <div class="dw-icon"><i class="fa-solid fa-pills"></i></div>
+            <div><h4>Active Prescriptions</h4><p>3 medications active</p></div>
+          </div>
+          <div class="dw-card rose" onclick="show404()">
+            <div class="dw-icon"><i class="fa-solid fa-flask"></i></div>
+            <div><h4>Pending Lab Reports</h4><p>2 reports pending</p></div>
+          </div>
+          <div class="dw-card blue" onclick="show404()">
+            <div class="dw-icon"><i class="fa-solid fa-receipt"></i></div>
+            <div><h4>Billing</h4><p>₹2,400 outstanding</p></div>
+          </div>
+        </div>
+        <div class="dash-grid">
+          <div class="dg-card">
+            <h3><i class="fa-solid fa-calendar-days"></i> Upcoming Appointments</h3>
+            <div class="appt-list">
+              <div class="appt-item" onclick="show404()">
+                <div class="appt-dot teal"></div>
+                <div class="appt-info"><strong>Dr. Aravind Kumar</strong><span>Cardiology • Jun 5, 10:30 AM</span></div>
+                <span class="appt-badge confirmed">Confirmed</span>
+              </div>
+              <div class="appt-item" onclick="show404()">
+                <div class="appt-dot rose"></div>
+                <div class="appt-info"><strong>Dr. Priya Nair</strong><span>Neurology • Jun 12, 2:00 PM</span></div>
+                <span class="appt-badge pending">Pending</span>
+              </div>
+              <div class="appt-item" onclick="show404()">
+                <div class="appt-dot gold"></div>
+                <div class="appt-info"><strong>Lab — Complete Blood Count</strong><span>Diagnostics • Jun 8, 7:30 AM</span></div>
+                <span class="appt-badge confirmed">Confirmed</span>
+              </div>
+            </div>
+            <button class="btn-primary sm mt" onclick="show404()">Book New Appointment</button>
+          </div>
+          <div class="dg-card">
+            <h3><i class="fa-solid fa-heart-pulse"></i> Health Summary</h3>
+            <div class="health-metrics">
+              <div class="hm-item" onclick="show404()">
+                <span class="hm-label">Blood Pressure</span>
+                <span class="hm-value good">118 / 76 mmHg</span>
+                <div class="hm-bar"><div class="hm-fill good" style="width:72%"></div></div>
+              </div>
+              <div class="hm-item" onclick="show404()">
+                <span class="hm-label">Blood Sugar (Fasting)</span>
+                <span class="hm-value warn">108 mg/dL</span>
+                <div class="hm-bar"><div class="hm-fill warn" style="width:60%"></div></div>
+              </div>
+              <div class="hm-item" onclick="show404()">
+                <span class="hm-label">Cholesterol</span>
+                <span class="hm-value good">182 mg/dL</span>
+                <div class="hm-bar"><div class="hm-fill good" style="width:80%"></div></div>
+              </div>
+              <div class="hm-item" onclick="show404()">
+                <span class="hm-label">BMI</span>
+                <span class="hm-value good">22.4</span>
+                <div class="hm-bar"><div class="hm-fill good" style="width:75%"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="dg-card">
+            <h3><i class="fa-solid fa-file-medical"></i> Recent Reports</h3>
+            <div class="report-list">
+              <div class="rl-item" onclick="show404()"><i class="fa-solid fa-file-pdf"></i><div><strong>Complete Blood Count</strong><span>May 20, 2026</span></div><span class="rl-download"><i class="fa-solid fa-download"></i></span></div>
+              <div class="rl-item" onclick="show404()"><i class="fa-solid fa-file-pdf"></i><div><strong>ECG Report</strong><span>May 15, 2026</span></div><span class="rl-download"><i class="fa-solid fa-download"></i></span></div>
+              <div class="rl-item" onclick="show404()"><i class="fa-solid fa-file-image"></i><div><strong>Chest X-Ray</strong><span>May 10, 2026</span></div><span class="rl-download"><i class="fa-solid fa-download"></i></span></div>
+            </div>
+          </div>
+          <div class="dg-card">
+            <h3><i class="fa-solid fa-bell"></i> Notifications</h3>
+            <div class="notif-list">
+              <div class="notif-item" onclick="show404()"><div class="notif-dot teal"></div><p>Your appointment with Dr. Kumar is confirmed for June 5.</p><span>2 hours ago</span></div>
+              <div class="notif-item" onclick="show404()"><div class="notif-dot gold"></div><p>Lab report for CBC is ready for download.</p><span>Yesterday</span></div>
+              <div class="notif-item" onclick="show404()"><div class="notif-dot rose"></div><p>Reminder: Take Metformin 500mg with dinner tonight.</p><span>5 hours ago</span></div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- PAGE: RESEARCH DASHBOARD -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div id="page-dashboard-research" class="page">
+    <div class="dashboard-page research-dash">
+      <aside class="dash-sidebar research-sidebar">
+        <div class="dsb-logo" onclick="triggerSplash()">
+          <div class="logo-mark sm"><i class="fa-solid fa-plus"></i></div>
+          <span>STACKLY</span>
+        </div>
+        <nav class="dsb-nav">
+          <a href="#" class="dsb-link active" onclick="show404(); return false;"><i class="fa-solid fa-chart-line"></i> Overview</a>
+          <a href="#" class="dsb-link" onclick="show404(); return false;"><i class="fa-solid fa-flask"></i> Active Trials</a>
+          <a href="#" class="dsb-link" onclick="show404(); return false;"><i class="fa-solid fa-database"></i> Patient Data</a>
+          <a href="#" class="dsb-link" onclick="show404(); return false;"><i class="fa-solid fa-book-medical"></i> Publications</a>
+          <a href="#" class="dsb-link" onclick="show404(); return false;"><i class="fa-solid fa-users"></i> Collaborators</a>
+          <a href="#" class="dsb-link" onclick="show404(); return false;"><i class="fa-solid fa-file-circle-check"></i> Ethics Board</a>
+          <a href="#" class="dsb-link" onclick="show404(); return false;"><i class="fa-solid fa-chart-bar"></i> Analytics</a>
+          <a href="#" class="dsb-link" onclick="show404(); return false;"><i class="fa-solid fa-gear"></i> Settings</a>
+        </nav>
+        <button class="dsb-logout" onclick="navigateTo('home')"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</button>
+      </aside>
+      <main class="dash-main">
+        <div class="dash-topbar">
+          <div>
+            <h2>Research Dashboard</h2>
+            <p>Stackly Research Institute — <span id="rdDate"></span></p>
+          </div>
+          <button class="btn-primary sm" onclick="show404()"><i class="fa-solid fa-plus"></i> New Protocol</button>
+        </div>
+        <div class="dash-widgets">
+          <div class="dw-card indigo" onclick="show404()">
+            <div class="dw-icon"><i class="fa-solid fa-flask"></i></div>
+            <div><h4>Active Trials</h4><p>7 ongoing studies</p></div>
+          </div>
+          <div class="dw-card emerald" onclick="show404()">
+            <div class="dw-icon"><i class="fa-solid fa-users"></i></div>
+            <div><h4>Enrolled Patients</h4><p>342 participants</p></div>
+          </div>
+          <div class="dw-card amber" onclick="show404()">
+            <div class="dw-icon"><i class="fa-solid fa-book-medical"></i></div>
+            <div><h4>Publications</h4><p>28 papers published</p></div>
+          </div>
+          <div class="dw-card crimson" onclick="show404()">
+            <div class="dw-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+            <div><h4>Pending Approvals</h4><p>3 awaiting ethics board</p></div>
+          </div>
+        </div>
+        <div class="dash-grid">
+          <div class="dg-card wide">
+            <h3><i class="fa-solid fa-flask"></i> Active Clinical Trials</h3>
+            <div class="trial-table">
+              <div class="tt-header"><span>Study Title</span><span>Phase</span><span>Enrolled</span><span>Target</span><span>Status</span></div>
+              <div class="tt-row" onclick="show404()"><span>Novel Immunotherapy for Stage III NSCLC</span><span class="tt-phase p2">Phase II</span><span>48</span><span>80</span><span class="tt-status active">Active</span></div>
+              <div class="tt-row" onclick="show404()"><span>Genetic Markers in Early-Onset Alzheimer's</span><span class="tt-phase p3">Phase III</span><span>112</span><span>150</span><span class="tt-status active">Active</span></div>
+              <div class="tt-row" onclick="show404()"><span>Robotic vs. Open Surgery Outcomes Study</span><span class="tt-phase p4">Observational</span><span>76</span><span>100</span><span class="tt-status recruit">Recruiting</span></div>
+              <div class="tt-row" onclick="show404()"><span>Gut Microbiome & Type-2 Diabetes Correlation</span><span class="tt-phase p1">Phase I</span><span>24</span><span>40</span><span class="tt-status recruit">Recruiting</span></div>
+              <div class="tt-row" onclick="show404()"><span>Pediatric Vaccine Safety Surveillance 2026</span><span class="tt-phase p4">Surveillance</span><span>82</span><span>200</span><span class="tt-status active">Active</span></div>
+            </div>
+          </div>
+          <div class="dg-card">
+            <h3><i class="fa-solid fa-book-open"></i> Recent Publications</h3>
+            <div class="pub-list">
+              <div class="pub-item" onclick="show404()"><div class="pub-icon"><i class="fa-solid fa-file-lines"></i></div><div><strong>Immunotherapy outcomes in solid tumors</strong><span>Journal of Oncology, April 2026</span></div></div>
+              <div class="pub-item" onclick="show404()"><div class="pub-icon"><i class="fa-solid fa-file-lines"></i></div><div><strong>AI-assisted ECG interpretation accuracy</strong><span>Cardiology Research, March 2026</span></div></div>
+              <div class="pub-item" onclick="show404()"><div class="pub-icon"><i class="fa-solid fa-file-lines"></i></div><div><strong>Robotic knee arthroplasty 3-year follow-up</strong><span>Orthopedic Surgery Int., Feb 2026</span></div></div>
+            </div>
+          </div>
+          <div class="dg-card">
+            <h3><i class="fa-solid fa-file-circle-check"></i> Ethics Board Queue</h3>
+            <div class="ethics-list">
+              <div class="el-item" onclick="show404()"><div class="el-dot amber"></div><div><strong>Genomic Data Sharing Protocol</strong><span>Submitted May 20 • Review pending</span></div></div>
+              <div class="el-item" onclick="show404()"><div class="el-dot amber"></div><div><strong>Pediatric Drug Dosage Study v2</strong><span>Submitted May 18 • Awaiting sign-off</span></div></div>
+              <div class="el-item" onclick="show404()"><div class="el-dot crimson"></div><div><strong>Stem Cell Therapy Expansion Proposal</strong><span>Submitted May 10 • Revision requested</span></div></div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- PAGE: 404 -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div id="page-404" class="page">
+    <div class="notfound-page">
+      <div class="nf-bg">
+        <div class="nf-orb n1"></div>
+        <div class="nf-orb n2"></div>
+      </div>
+      <div class="nf-content">
+        <div class="nf-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+        <div class="nf-code">404</div>
+        <h2>Page Not Found</h2>
+        <p>The page you are looking for does not exist or is currently under construction. Please return to the home page.</p>
+        <div class="nf-actions">
+          <button class="btn-outline-white" onclick="goBack()"><i class="fa-solid fa-arrow-left"></i> Go Back</button>
+          <button class="btn-primary" onclick="navigateTo('home')"><i class="fa-solid fa-house-medical"></i> Back to Home</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- FOOTER -->
+  <!-- ═══════════════════════════════════════════ -->
+  <footer class="footer" id="footer">
+    <div class="footer-top">
+      <div class="ft-bg">
+        <div class="ft-orb f1"></div>
+        <div class="ft-orb f2"></div>
+      </div>
+      <div class="container">
+        <div class="footer-grid">
+
+          <!-- Brand Column -->
+          <div class="fg-col brand-col">
+            <div class="footer-logo" id="footerLogo">
+              <div class="logo-mark"><i class="fa-solid fa-plus"></i></div>
+              <div class="logo-text">
+                <span class="logo-stackly">STACKLY</span>
+                <span class="logo-sub">HOSPITAL & MEDICAL</span>
+              </div>
+            </div>
+            <p class="footer-tagline">Healing with Heart. Leading with Science. Transforming lives across Tamil Nadu since 2010.</p>
+            <div class="footer-address">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Chinna Thirupathi, Salem,<br/>Tamil Nadu — 636 001</span>
+            </div>
+            <div class="footer-social">
+              <a href="#" onclick="show404(); return false;" class="soc-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" onclick="show404(); return false;" class="soc-icon" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+              <a href="#" onclick="show404(); return false;" class="soc-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" onclick="show404(); return false;" class="soc-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="#" onclick="show404(); return false;" class="soc-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="fg-col">
+            <h4 class="fg-title">Quick Links</h4>
+            <ul class="fg-list">
+              <li><a href="#home" onclick="navigateTo('home'); return false;">Home</a></li>
+              <li><a href="#services" onclick="navigateTo('services'); return false;">Services</a></li>
+              <li><a href="#doctors" onclick="navigateTo('doctors'); return false;">Our Doctors</a></li>
+              <li><a href="#about" onclick="navigateTo('about'); return false;">About Us</a></li>
+              <li><a href="#contact" onclick="navigateTo('contact'); return false;">Contact</a></li>
+              <li><a href="#" onclick="show404(); return false;">Careers</a></li>
+            </ul>
+          </div>
+
+          <!-- Departments -->
+          <div class="fg-col">
+            <h4 class="fg-title">Departments</h4>
+            <ul class="fg-list">
+              <li><a href="#services" onclick="navigateTo('services'); return false;">Cardiology</a></li>
+              <li><a href="#services" onclick="navigateTo('services'); return false;">Neurology</a></li>
+              <li><a href="#services" onclick="navigateTo('services'); return false;">Orthopedics</a></li>
+              <li><a href="#services" onclick="navigateTo('services'); return false;">Oncology</a></li>
+              <li><a href="#services" onclick="navigateTo('services'); return false;">Pediatrics</a></li>
+              <li><a href="#services" onclick="navigateTo('services'); return false;">Ophthalmology</a></li>
+              <li><a href="#services" onclick="navigateTo('services'); return false;">Psychiatry</a></li>
+              <li><a href="#services" onclick="navigateTo('services'); return false;">Rehabilitation</a></li>
+            </ul>
+          </div>
+
+          <!-- Patient Services -->
+          <div class="fg-col">
+            <h4 class="fg-title">Patient Services</h4>
+            <ul class="fg-list">
+              <li><a href="#" onclick="show404(); return false;">Book Appointment</a></li>
+              <li><a href="#" onclick="show404(); return false;">Tele-Consultation</a></li>
+              <li><a href="#" onclick="show404(); return false;">Lab Reports</a></li>
+              <li><a href="#" onclick="show404(); return false;">Insurance &amp; Billing</a></li>
+              <li><a href="#" onclick="show404(); return false;">Health Packages</a></li>
+              <li><a href="#" onclick="show404(); return false;">International Patients</a></li>
+              <li><a href="#" onclick="show404(); return false;">Patient Rights</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact & Hours -->
+          <div class="fg-col">
+            <h4 class="fg-title">Contact & Hours</h4>
+            <div class="fg-contact">
+              <div class="fgc-item"><i class="fa-solid fa-phone"></i><a href="tel:18001800000" onclick="return false;" style="color:inherit;">1800-STACKLY (Toll Free)</a></div>
+              <div class="fgc-item"><i class="fa-solid fa-phone-volume"></i><a href="tel:+914270000000" onclick="return false;" style="color:inherit;">+91 427 000 0000</a></div>
+              <div class="fgc-item"><i class="fa-solid fa-envelope"></i><a href="#contact" onclick="navigateTo('contact'); return false;" style="color:inherit;">info@stacklyhospital.com</a></div>
+              <div class="fgc-item emergency"><i class="fa-solid fa-truck-medical"></i><span>Emergency 24 / 7</span></div>
+            </div>
+            <div class="fg-hours">
+              <div class="fgh-row"><span>OPD</span><span>8:00 AM – 8:00 PM</span></div>
+              <div class="fgh-row"><span>Mon – Saturday</span><span>All Departments</span></div>
+              <div class="fgh-row highlight"><span>Emergency</span><span>24 Hrs / 365 Days</span></div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Newsletter -->
+        <div class="footer-newsletter">
+          <div class="fn-text">
+            <h4>Stay Informed with Stackly Health Updates</h4>
+            <p>Subscribe for the latest health tips, news, and hospital updates</p>
+          </div>
+          <div class="fn-form">
+            <input type="email" id="newsletter-email" placeholder="Enter your email address" />
+            <button onclick="subscribeNewsletter()">Subscribe</button>
+          </div>
+          <span class="cf-error" id="newsletter-err" style="color:#f4a5a5;margin-top:8px;display:block;min-height:16px;font-size:12px;"></span>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="fb-inner">
+          <p>&copy; 2026 Stackly Hospital & Medical. All Rights Reserved. Chinna Thirupathi, Salem.</p>
+          <div class="fb-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Use</a>
+            <a href="#">Sitemap</a>
+            <a href="#">Accessibility</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
